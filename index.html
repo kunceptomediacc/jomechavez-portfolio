@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joma Echavez | Designer who builds automations</title>
+  <meta name="description" content="Joma Echavez: web and graphic designer with 12+ years of experience who also builds AI automations with n8n, agents and AI video pipelines. Remote from Bohol, Philippines.">
+  <meta property="og:title" content="Joma Echavez | Designer who builds automations">
+  <meta property="og:description" content="Web design, AI automation and AI video. Remote, available now.">
+  <meta name="theme-color" content="#ecebe6">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=39">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Floating pill nav -->
+  <nav class="pill" aria-label="Main">
+    <a href="#top" class="pill__home" aria-label="Back to top">JE</a>
+    <a href="#services">Services</a>
+    <a href="#builds">Builds</a>
+    <a href="#live">Live</a>
+    <a href="#experience">Experience</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact" class="pill__cta">Hire me</a>
+  </nav>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <!-- Shiny satin background (WebGL, js/shine.js): the light follows the cursor -->
+      <canvas class="hero__bg" data-shine aria-hidden="true"></canvas>
+      <svg class="hero__wires" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20 520 C 220 520, 260 260, 480 260 S 760 470, 980 420 S 1180 180, 1240 200" />
+        <path d="M-20 140 C 180 140, 300 380, 520 400 S 820 160, 1000 230 S 1160 560, 1240 540" />
+      </svg>
+
+      <div class="hero__meta hero__meta--left">
+        <span class="mono"><i class="dot"></i> Available now · Remote</span>
+      </div>
+      <div class="hero__meta hero__meta--right">
+        <span class="mono">Bohol, PH · UTC+8 · <time id="clock">--:--</time></span>
+      </div>
+
+      <h1 class="hero__name">
+        <span class="hero__line" data-hero>JOMA</span>
+        <span class="hero__card" data-hero-card aria-hidden="true">
+          <span class="node node--a">Design</span>
+          <span class="node node--b">n8n</span>
+          <span class="node node--c">AI Video</span>
+          <span class="hero__initials">JE</span>
+          <!-- Avatar scene: JS adds the running agents, the swarm and the cracked glass around these poses.
+               Without JS only the front pose shows. -->
+          <span class="hero__flip">
+          <span class="hero__photo">
+            <span class="hero__actor">
+              <span class="hero__avatar">
+                <img class="pose pose--front" src="assets/img/pose-front.webp" alt="" width="1024" height="1536" onerror="this.closest('.hero__photo').remove()">
+                <img class="pose pose--side" src="assets/img/pose-look-left.webp" alt="" width="1024" height="1536">
+                <img class="pose pose--side-r" src="assets/img/pose-look-right.webp" alt="" width="1024" height="1536">
+                <img class="pose pose--shock" src="assets/img/pose-shock.webp" alt="" width="1024" height="1536">
+              </span>
+            </span>
+          </span>
+          <!-- Back of the card: shown when it turns over leaving "What I do" (desktop). JS fills it with the agent crew. -->
+          <span class="hero__back">
+            <span class="back__crew"></span>
+            <span class="hero__back-label"><b>Joma Echavez</b>Designer who builds automations</span>
+          </span>
+          </span>
+          <!-- Kuncepto badge: pops in at the bottom of the card from "AI Automation" on (desktop). Outside the flip, so it never turns over. -->
+          <span class="card-logo-turn" data-logo-turn><span class="card-logo" data-card-logo><img src="assets/img/kuncepto-logo.webp" alt="" width="800" height="235" loading="lazy" decoding="async"></span></span>
+        </span>
+        <span class="hero__line" data-hero>ECHAVEZ</span>
+      </h1>
+
+      <p class="hero__tag" data-hero>Designer who <em>builds automations.</em></p>
+      <p class="hero__sub" data-hero>12+ years of web, brand and video work, now wired to n8n, AI agents and AI video pipelines.</p>
+    </section>
+
+    <!-- SERVICES: stacking cards -->
+    <section class="services" id="services">
+      <header class="section-head">
+        <span class="mono">/ 01 — What I do</span>
+        <h2>Five ways I can <em>take work off your plate.</em></h2>
+      </header>
+
+      <div class="services__body">
+      <div class="stack">
+        <article class="card" style="--i:0">
+          <div class="card__top"><span class="mono">01 · Longest track record</span><span class="card__num">01</span></div>
+          <h3>Web Design</h3>
+          <p>Responsive, fast, mobile-first sites for small businesses and nonprofits, from first sketch to launch. I design it, build it and hand you something you can update yourself.</p>
+          <ul class="chips"><li>WordPress</li><li>Shopify</li><li>Wix</li><li>HTML / CSS / JS</li><li>GSAP</li><li>Cloudflare</li></ul>
+        </article>
+
+        <article class="card" style="--i:1" data-logo-pop>
+          <div class="card__top"><span class="mono">02 · Hours back every week</span><span class="card__num">02</span></div>
+          <h3>AI Automation</h3>
+          <p>I connect the tools you already use so the repetitive work runs itself: lead capture, reports, emails, content. Multi-step n8n workflows, AI agents and API integrations, with fallbacks so they don't break quietly.</p>
+          <ul class="chips"><li>n8n</li><li>Make / Zapier</li><li>OpenAI · Gemini · Groq</li><li>Google Sheets</li><li>MCP servers</li><li>Docker</li></ul>
+        </article>
+
+        <article class="card" style="--i:2">
+          <div class="card__top"><span class="mono">03 · Newest strength</span><span class="card__num">03</span></div>
+          <h3>AI Video &amp; Content</h3>
+          <p>Ad spots, promos and story series made with AI video tools, edited the classic way. I also build pipelines that render whole series automatically, ready to post.</p>
+          <ul class="chips"><li>Higgsfield</li><li>After Effects</li><li>Premiere</li><li>Suno</li><li>Automated rendering</li></ul>
+        </article>
+
+        <article class="card" style="--i:3">
+          <div class="card__top"><span class="mono">04 · Where it started</span><span class="card__num">04</span></div>
+          <h3>Graphic &amp; Brand</h3>
+          <p>Logos, brand kits, social ads and campaign visuals. Years of Facebook ad creative for US clients taught me to design for the click, not just the look.</p>
+          <ul class="chips"><li>Photoshop</li><li>Illustrator</li><li>Brand kits</li><li>Social ads</li><li>Canva</li></ul>
+        </article>
+
+        <article class="card" style="--i:4">
+          <div class="card__top"><span class="mono">05 · The quiet backbone</span><span class="card__num">05</span></div>
+          <h3>Tech &amp; Ops Support</h3>
+          <p>Ran IT for a retail chain in Saudi Arabia: networks, SQL, POS, Windows. Add customer support and remote ops roles, and I'm comfortable owning the unglamorous parts too.</p>
+          <ul class="chips"><li>Networking</li><li>SQL</li><li>POS systems</li><li>Windows / PowerShell</li><li>Customer support</li></ul>
+        </article>
+      </div>
+      <!-- Desktop: the hero card glides down and stays pinned here while the cards stack -->
+      <div class="dock-col" aria-hidden="true"><span class="card-dock" data-card-dock></span></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-label="Quick facts">
+      <div class="marquee__track">
+        <span>12+ years designing</span><span>✦</span>
+        <span>6 automation systems built</span><span>✦</span>
+        <span>Remote since 2016</span><span>✦</span>
+        <span>Web · Automation · AI Video</span><span>✦</span>
+        <span>English · Tagalog · Cebuano</span><span>✦</span>
+        <span>Available now</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- BUILDS -->
+    <section class="builds" id="builds">
+      <header class="section-head">
+        <span class="mono">/ 02 — Selected builds</span>
+        <h2>Real projects, <em>running today.</em></h2>
+      </header>
+
+      <ol class="build-list">
+        <li class="build" data-img="assets/img/agenthq.webp">
+          <span class="build__n mono">01</span>
+          <span class="build__title">Agent HQ</span>
+          <span class="build__kind">Pixel-art office for 22 AI agents · Live status, voice, chat</span>
+          <span class="build__year mono">2026</span>
+        </li>
+        <li class="build" data-img="assets/img/pwcf.webp">
+          <span class="build__n mono">02</span>
+          <span class="build__title">PhilWorld Care Foundation</span>
+          <span class="build__kind">Client website · Nonprofit</span>
+          <span class="build__year mono">2026</span>
+        </li>
+        <li class="build" data-img="assets/img/swiperme.webp">
+          <span class="build__n mono">03</span>
+          <span class="build__title">Swiper Me Carwash</span>
+          <span class="build__kind">Client website · Scroll-driven</span>
+          <span class="build__year mono">2026</span>
+        </li>
+        <li class="build" data-tile="15-section coaching page · native GHL calendar, forms and workflows · no custom code">
+          <span class="build__n mono">04</span>
+          <span class="build__title">WePrept Coaching Templates</span>
+          <span class="build__kind">Client work · GoHighLevel · In progress</span>
+          <span class="build__year mono">2026</span>
+        </li>
+        <li class="build" data-img="assets/img/boholplay.webp">
+          <span class="build__n mono">05</span>
+          <span class="build__title">BoholPlay</span>
+          <span class="build__kind">Court booking app · Cloudflare Workers + D1</span>
+          <span class="build__year mono">2026</span>
+        </li>
+        <li class="build" data-img="assets/img/whatif.webp">
+          <span class="build__n mono">06</span>
+          <span class="build__title">WHAT IF… series</span>
+          <span class="build__kind">78 animated shorts · Scripted-to-rendered pipeline</span>
+          <span class="build__year mono">2026</span>
+        </li>
+        <li class="build" data-tile="Orchestrator → Analyzer → Planner → Developer">
+          <span class="build__n mono">07</span>
+          <span class="build__title">Multi-agent n8n pipeline</span>
+          <span class="build__kind">Automation · Groq/Gemini fallback</span>
+          <span class="build__year mono">2026</span>
+        </li>
+        <li class="build" data-tile="Python core · SQLite audit trail · approval-gated actions · 149 tests">
+          <span class="build__n mono">08</span>
+          <span class="build__title">Moshpit</span>
+          <span class="build__kind">Local-first agent control surface</span>
+          <span class="build__year mono">2026</span>
+        </li>
+        <li class="build" data-tile="Voice in → RAG → answer out, on Cloudflare">
+          <span class="build__n mono">09</span>
+          <span class="build__title">Voice RAG Chatbot</span>
+          <span class="build__kind">AI · Cloudflare Workers</span>
+          <span class="build__year mono">2026</span>
+        </li>
+        <li class="build" data-tile="6 agents · Ollama · MCP · Sheets reports">
+          <span class="build__n mono">10</span>
+          <span class="build__title">AI Agent Conference</span>
+          <span class="build__kind">Python · Local LLMs · MCP</span>
+          <span class="build__year mono">2026</span>
+        </li>
+      </ol>
+      <div class="build-preview" aria-hidden="true"><div class="build-preview__inner"></div></div>
+    </section>
+
+    <!-- LIVE WEBSITES -->
+    <section class="live" id="live">
+      <header class="section-head">
+        <span class="mono">/ 03 — Live websites</span>
+        <h2>Live sites, <em>click and explore.</em></h2>
+      </header>
+      <ul class="live-grid">
+        <li>
+          <a class="site" href="https://webos.kuncepto-portfolio.workers.dev/" target="_blank" rel="noopener">
+            <span class="site__frame">
+              <span class="site__bar" aria-hidden="true"><i></i><i></i><i></i><span class="site__url">webos.kuncepto-portfolio.workers.dev</span></span>
+              <span class="site__shot"><img src="assets/img/live/live-webos.webp" alt="Home page of Kuncepto Portfolio OS" width="960" height="600" loading="lazy" decoding="async"></span>
+            </span>
+            <span class="site__meta">
+              <span class="site__n mono">01</span>
+              <span class="site__title">Kuncepto Portfolio OS</span>
+              <span class="site__kind">A portfolio you use like a desktop · apps, voice, projects</span>
+              <span class="site__go mono">Visit<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="site" href="https://boholplay.online/" target="_blank" rel="noopener">
+            <span class="site__frame">
+              <span class="site__bar" aria-hidden="true"><i></i><i></i><i></i><span class="site__url">boholplay.online</span></span>
+              <span class="site__shot"><img src="assets/img/live/live-boholplay.webp" alt="Home page of BoholPlay" width="960" height="600" loading="lazy" decoding="async"></span>
+            </span>
+            <span class="site__meta">
+              <span class="site__n mono">02</span>
+              <span class="site__title">BoholPlay</span>
+              <span class="site__kind">Court booking platform · now piloting with venues</span>
+              <span class="site__go mono">Visit<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="site" href="https://south-metro-home-preview.kuncepto-portfolio.workers.dev/" target="_blank" rel="noopener">
+            <span class="site__frame">
+              <span class="site__bar" aria-hidden="true"><i></i><i></i><i></i><span class="site__url">south-metro-home-preview…workers.dev</span></span>
+              <span class="site__shot"><img src="assets/img/live/live-southmetro.webp" alt="Home page of South Metro Home Services" width="960" height="600" loading="lazy" decoding="async"></span>
+            </span>
+            <span class="site__meta">
+              <span class="site__n mono">03</span>
+              <span class="site__title">South Metro Home Services</span>
+              <span class="site__kind">Home-services website · client preview</span>
+              <span class="site__go mono">Visit<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="site" href="https://preview-1796326260059965424.vibepreview.app/" target="_blank" rel="noopener">
+            <span class="site__frame">
+              <span class="site__bar" aria-hidden="true"><i></i><i></i><i></i><span class="site__url">preview-…vibepreview.app</span></span>
+              <span class="site__shot"><img src="assets/img/live/live-elara.webp" alt="Home page of Elara Vale, Business Coach" width="960" height="600" loading="lazy" decoding="async"></span>
+            </span>
+            <span class="site__meta">
+              <span class="site__n mono">04</span>
+              <span class="site__title">Elara Vale, Business Coach</span>
+              <span class="site__kind">Coaching website · preview</span>
+              <span class="site__go mono">Visit<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement">
+      <p class="statement__text" id="statement">Most designers stop at the mockup. Most automation people never think about the person on the other end. I do both: I make it look right, then I make it run by itself, so you get your hours back and your customers get something worth using.</p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience" id="experience">
+      <header class="section-head">
+        <span class="mono">/ 04 — Experience</span>
+        <h2>Sixteen years, <em>on-site and remote.</em></h2>
+      </header>
+      <ul class="xp">
+        <li><div><h3>Founder · Web, Design &amp; AI Builds</h3><span>Kuncepto (freelance)</span></div><span class="mono">2013 — Now</span></li>
+        <li><div><h3>Delivery Operations Coordinator</h3><span>Fast Track (SPX partner)</span></div><span class="mono">2026</span></li>
+        <li><div><h3>Hospice Documentation Support</h3><span>MedInform Solutions · Remote</span></div><span class="mono">2024 — 2026</span></li>
+        <li><div><h3>Retention &amp; Social Media Support</h3><span>IBEX Global Solutions</span></div><span class="mono">2021 — 2023</span></li>
+        <li><div><h3>Graphic &amp; Web Designer</h3><span>Gabtech Global Solutions</span></div><span class="mono">2019 — 2020</span></li>
+        <li><div><h3>Graphic Artist · FB Ads</h3><span>Wake Media · Remote, California</span></div><span class="mono">2016 — 2018</span></li>
+        <li><div><h3>IT Administrator</h3><span>Saudi Marketing Co. / FARM Superstores · KSA</span></div><span class="mono">2014 — 2016</span></li>
+        <li><div><h3>Web Designer</h3><span>Sushi Digital</span></div><span class="mono">2012 — 2014</span></li>
+        <li><div><h3>Web Designer &amp; Team Lead</h3><span>Cleverlearn English Language Institute</span></div><span class="mono">2010 — 2012</span></li>
+      </ul>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <header class="section-head">
+        <span class="mono">/ 05 — Questions</span>
+        <h2>Before you <em>hit send.</em></h2>
+      </header>
+      <details><summary>What hours do you work?</summary><p>I'm in the Philippines (UTC+8) and comfortable working US or Australian business hours. Most clients get overlap for calls plus work done while they sleep.</p></details>
+      <details><summary>Can you take over an existing website or workflow?</summary><p>Yes. I can audit what you have, fix what's broken and document it so you're never stuck depending on one person.</p></details>
+      <details><summary>Do you work hourly or per project?</summary><p>Both. Ongoing support and automation upkeep work well hourly; a website or a single workflow is usually a fixed quote after a short call.</p></details>
+      <details><summary>Which automation tool should I use?</summary><p>It depends on your volume and budget. I mostly build in n8n (self-hostable, no per-task fees), but I'll work in Make or Zapier if that's what your team already uses.</p></details>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <span class="mono">/ 06 — Contact</span>
+      <h2 class="contact__big">Let's build<br><em>something useful.</em></h2>
+      <button class="contact__mail" type="button" data-open-form aria-haspopup="dialog" aria-controls="mail-form">Send me a message <span aria-hidden="true">→</span></button>
+      <div class="contact__links">
+        <a class="social" href="https://www.linkedin.com/in/joma-valor-t-echavez-194074a1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11z"/></svg><span>LinkedIn</span><span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="social" href="https://github.com/kunceptomediacc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><span>GitHub</span><span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+
+      <!-- Pop-up message form (js/contact.js). Delivered by FormSubmit (formsubmit.co) to data-to.
+           The very first submission from the live site sends an activation email: click it once, then messages arrive.
+           Clear data-endpoint to fall back to opening the visitor's email app instead. -->
+      <dialog class="mail-form" id="mail-form" aria-labelledby="mail-form-title" data-lenis-prevent>
+        <form class="mail-form__body" data-mail-form data-to="jomaechavez@gmail.com" data-endpoint="https://formsubmit.co/ajax/jomaechavez@gmail.com" novalidate>
+          <header class="mail-form__head">
+            <div>
+              <span class="mono">/ New message</span>
+              <h2 id="mail-form-title">Send me a message</h2>
+            </div>
+            <button class="mail-form__close" type="button" data-close-form aria-label="Close the form">×</button>
+          </header>
+          <div class="mail-form__row">
+            <label class="field"><span>Your name</span><input name="name" type="text" autocomplete="name" required maxlength="100"><em class="field__err" aria-live="polite"></em></label>
+            <label class="field"><span>Your email</span><input name="email" type="email" autocomplete="email" required maxlength="150"><em class="field__err" aria-live="polite"></em></label>
+          </div>
+          <label class="field"><span>Subject</span><input name="subject" type="text" required maxlength="150"><em class="field__err" aria-live="polite"></em></label>
+          <label class="field"><span>Message</span><textarea name="message" rows="6" required maxlength="5000"></textarea><em class="field__err" aria-live="polite"></em></label>
+          <input class="mail-form__trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="mail-form__foot">
+            <p class="mail-form__status" data-form-status role="status"></p>
+            <button class="mail-form__submit" type="submit">Submit <span aria-hidden="true">→</span></button>
+          </div>
+        </form>
+      </dialog>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span class="mono">© 2026 Joma Valor T. Echavez</span>
+    <span class="mono">Designed &amp; built by hand. Bohol, Philippines.</span>
+    <span class="foot__social"><a href="https://www.linkedin.com/in/joma-valor-t-echavez-194074a1" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11z"/></svg></a><a href="https://github.com/kunceptomediacc" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a></span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/shine.js?v=2" defer></script>
+  <script src="js/contact.js?v=2" defer></script>
+  <script src="js/main.js?v=35" defer></script>
+</body>
+</html>
